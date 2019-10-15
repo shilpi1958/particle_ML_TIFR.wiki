@@ -9,9 +9,9 @@ p p > W j j (wjets_2.lhe)
 <br>
 2.Used mymain03.cc to produce the pdf of plots
 <br>
-(wjets_0.pdf)
+(ptdist_wjets_0.pdf)
 <br>
-(wjets_1.pdf)
+(ptdist_wjets_1.pdf)
 <br>
-(wjets_2.pdf)
+(ptdist_wjets_2.pdf)
 <br>
